@@ -1,3 +1,5 @@
+## Detailed description of main functionalities (functional requirements)
+
 - **Function**: Download file
   - **Description**: The user selects the proper button to download the text of his program
   - **Inputs**: The text of the program
