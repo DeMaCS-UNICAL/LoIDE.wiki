@@ -1,1 +1,1 @@
-1. [Functionalities](https://github.com/DeMaCS-UNICAL/LoIDE/wiki/Functionalities)
+1. [Features](https://github.com/DeMaCS-UNICAL/LoIDE/wiki/Functionalities)
