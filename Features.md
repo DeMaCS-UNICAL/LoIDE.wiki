@@ -1,10 +1,8 @@
 ## Detailed description of main features (functional requirements)
 
 - **Function**: Download file
-  - **Description**: User selects the proper button to download input program (text)
-  - **Inputs**: Input program (text)
-  - **Source**: Text is submitted as input by the user 
-  - **Outputs**: File .txt (or possible other formats)
+  - **Description**: User selects the proper button to download solver options, program, output
+  - **Outputs**: File .json
   - **Destination**: Download and save on local computer or other devices
 
 - **Function**: Insert examples to test
@@ -12,14 +10,14 @@
   - **Inputs**: Input problem (text)
   - **Source**: Insertion of the problem in editor is automatically performed by the app
   - **Outputs**: Solution of the problem 
-  - **Destination**: App returns output as the problem is solved by the selected ASP Solver 
+  - **Destination**: App returns output as the problem is solved by the selected Solver 
 
 - **Function**: Syntax highlighting
-  - **Description**: Text is highlighted with different colors according to part of the ASP syntax, such as comments, terms, aggregate literals
+  - **Description**: Text is highlighted with different colors according to part of the ASP-Core-2 syntax, such as comments, terms, aggregate literals
   - **Inputs**: Input program (text) 
   - **Source**: Text will be provided in input by the user in the text editor 
   - **Outputs**: Syntax highlights
-  - **Destination**: Syntax will be managed by the text editor _Ace_, integrated in the app according to ASP language
+  - **Destination**: Syntax will be managed by the text editor _Ace_, integrated in the app according to ASP-Core-2 language syntax 
 
 - **Function**: Interactive report of syntax errors
   - **Description**: User clicks the error icon in the proper line, a report of possible syntactic errors will be displayed
