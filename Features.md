@@ -1,47 +1,39 @@
-## Detailed description of main features (functional requirements)
+## Description of main features 
+* _Upload file_     
 
-- **Function**: Download file
-  - **Description**: User selects the proper button to download solver options, program, output
-  - **Outputs**: File .json
-  - **Destination**: Download and save on local computer or other devices
+In the right section you can drag and drop the file to upload, or you can manually select it by the button _choose file_.     
+You can only upload one file at a time. If you upload a second file, and in particular a configuration file _(.json)_, all the previous configurations will be deleted and setted with the new one.     
+Accept any type of file format, in particular, if the file is .json it will set the configuration, otherwise it will show on text editor.     
+At the end of the completed upload, the section will be closed automatically.
 
-- **Function**: Insert examples to test
-  - **Description**: User can click on many typical problems, ready to be solved
-  - **Inputs**: Input problem (text)
-  - **Source**: Insertion of the problem in editor is automatically performed by the app
-  - **Outputs**: Solution of the problem 
-  - **Destination**: App returns output as the problem is solved by the selected Solver 
+* _Download_
 
-- **Function**: Syntax highlighting
-  - **Description**: Text is highlighted with different colors according to part of the ASP-Core-2 syntax, such as comments, terms, aggregate literals
-  - **Inputs**: Input program (text) 
-  - **Source**: Text will be provided in input by the user in the text editor 
-  - **Outputs**: Syntax highlights
-  - **Destination**: Syntax will be managed by the text editor _Ace_, integrated in the app according to ASP-Core-2 language syntax 
+You can download a configuration file _.json_ and inside we find, by default in json format, the solver options, program and output.    
+Example:     
+```
+{
+  "language": "asp",
+  "engine": "dlv",
+  "option": [
+    {
+      "name": "filter",
+      "value": [
+        "text"
+      ]
+    }
+  ],
+  "runAuto": "true",
+  "tab": [
+    "editor1"
+  ],
+  "program": "text(1). text(2). test(5)",
+  "output": "{text(1), text(2)}"
+}
+```
+It is possible to choose to save, apart from the option, or only input or only output.
 
-- **Function**: Interactive report of syntax errors
-  - **Description**: User clicks the error icon in the proper line, a report of possible syntactic errors will be displayed
-  - **Inputs**: Input program (text)
-  - **Source**: Text will be submitted as input by the user 
-  - **Outputs**: Syntactic errors will be displayed
-  - **Destination**: Syntactic errors will be detected by the text editor _Ace_
-
-- **Function**: Choose Solver
-  - **Description**: Program can be evaluated by a number of listed solvers 
-  - **Inputs**: Input program (text)
-  - **Source**: Text will be submitted as input by the user or selected from several examples 
-  - **Outputs**: Output from the selected solver 
-  - **Destination**: ASP solver chosen
-
-- **Function**: Customize solver options  
-  - **Description**: User can choose an option that filtering or enriching output from the chosen solver 
-  - **Inputs**: Solver option
-  - **Source**: Selected by the user 
-  - **Outputs**: Solver output according to selected solver option
-  - **Destination**: ASP solver chosen 
-  - **Pre-condition**: Solver must be selected  
-
-- **Function**: Display results from the solver 
-  - **Description**: Results appear in the right container. They consist of the answer sets and possibly some debugging information
-  - **Outputs**: Visualization of execution results 
-  - **Destination**: Gui
+* _Tabs_     
+  
+There is the possibility to have more editor open contemporarily thanks to the tabs, to add or delete them, with the difference that if you want to delete one of them, you have to confirm it. If there is only one tab, you can delete it and will automatically add another.     
+In the solver options panel we find the possibility to execute more programs at the same time selecting which tab to execute. If none is selected, it will execute the program in the tab open.     
+The options of the tab in this panel, will automatically add or delete whenever you add or delete a tab in the main panel.
