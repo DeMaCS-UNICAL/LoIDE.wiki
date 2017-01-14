@@ -34,6 +34,6 @@ It is possible to choose to save, apart from the option, or only input or only o
 
 * _Tabs_     
   
-There is the possibility to have more editor open contemporarily thanks to the tabs, to add or delete them, with the difference that if you want to delete one of them, you have to confirm it. If there is only one tab, you can delete it and will automatically add another.     
-In the solver options panel we find the possibility to execute more programs at the same time selecting which tab to execute. If none is selected, it will execute the program in the tab open.     
+You can have more editors at the same time thanks to the tabs feature; you can add or delete them, but if you want to delete one of them, you have to confirm it (in order to avoid mistakes). If there is only one tab, you can delete it and will automatically add another.
+In the solver options panel we find the possibility to execute more programs at the same time selecting which tab to execute. If none is selected, it will execute the program in the tab open.
 The options of the tab in this panel, will automatically add or delete whenever you add or delete a tab in the main panel.
