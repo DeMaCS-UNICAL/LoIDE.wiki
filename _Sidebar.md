@@ -1,6 +1,6 @@
 1. [Features](https://github.com/DeMaCS-UNICAL/LoIDE/wiki/Features)
 2. [Technical Features] (https://github.com/DeMaCS-UNICAL/LoIDE/wiki/Technical-Features)
-3. [APIs](https://github.com/DeMaCS-UNICAL/LoIDE/wiki/API)
+3. [APIs](https://github.com/DeMaCS-UNICAL/LoIDE/wiki/APIs)
 4. [Quick Start Guide](https://github.com/DeMaCS-UNICAL/LoIDE/wiki/Quick-Start-Guide)
 5. [Shortcuts](https://github.com/DeMaCS-UNICAL/LoIDE/wiki/Shortcuts)
 6. [Web IDE description](https://github.com/DeMaCS-UNICAL/LoIDE/wiki/Web-IDE-description)
