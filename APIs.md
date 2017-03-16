@@ -32,6 +32,7 @@ The datas are in **_Json_** format.
 }`     
 
 ### Error Request     
+_**Please note the missing dot in the logic program**_     
 * **Content**: `{
   "language": "asp",
   "engine": "dlv",
