@@ -1,10 +1,6 @@
 ## Description of the each part of the web ui 
 
-_**At the center**_ of the screen there are the tabs, that contain the text editor to insert the program to execute.     
-The syntax will be highlighted according to the standard _ASP-Core-2_.     
-The window will be resized according to the dimension of your browser.
-
-In the navigation bar there are:
+In the _**navigation bar**_ there are:
 * The logo
 * The Run button to execute the program with the options of the solver
 * The About button witch will be open a modal window with the description of the project, the name of the team and the link to github
@@ -14,6 +10,14 @@ In the navigation bar there are:
 For the Run, Download and Upload button, there are _shortcuts_ to use it in the quickest way.     
 If you hover with the mouse one of these buttons, will display the shortcut based on the operation system.     
 For example, for those using MacOS will display the button _command_ rather than _control_. 
+
+
+***
+
+
+_**At the center**_ of the screen there are the tabs, that contain the text editor to insert the program to execute.     
+The syntax will be highlighted according to the standard _ASP-Core-2_.     
+The window will be resized according to the dimension of your browser.
 
 ***
     
