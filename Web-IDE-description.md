@@ -11,12 +11,14 @@ For the Run, Download and Upload button, there are _shortcuts_ to use it in the 
 If you hover with the mouse one of these buttons, will display the shortcut based on the operation system.     
 For example, for those using MacOS will display the button _command_ rather than _control_. 
 
+![](https://github.com/DeMaCS-UNICAL/LoIDE/blob/master/docs/screenshots/s1.png)
+***
+
 _**At the center**_ of the screen there are the tabs, that contain the text editor to insert the program to execute.     
 The syntax will be highlighted according to the standard _ASP-Core-2_.     
 The window will be resized according to the dimension of your browser.
 
-![](https://github.com/DeMaCS-UNICAL/LoIDE/blob/master/docs/screenshots/screenshot1.png)
-
+![](https://github.com/DeMaCS-UNICAL/LoIDE/blob/master/docs/screenshots/s2.png)
 
 ***
     
