@@ -11,13 +11,12 @@ For the Run, Download and Upload button, there are _shortcuts_ to use it in the 
 If you hover with the mouse one of these buttons, will display the shortcut based on the operation system.     
 For example, for those using MacOS will display the button _command_ rather than _control_. 
 
-
-***
-
-
 _**At the center**_ of the screen there are the tabs, that contain the text editor to insert the program to execute.     
 The syntax will be highlighted according to the standard _ASP-Core-2_.     
 The window will be resized according to the dimension of your browser.
+
+![](https://github.com/DeMaCS-UNICAL/LoIDE/blob/master/docs/screenshots/screenshot1.png)
+
 
 ***
     
@@ -25,7 +24,9 @@ _**At the right**_, there is the section of the output, where they will display 
 Next to this section there is a bar, and thanks to this you can resize or hide, temporarily, the section of the output.     
 Next to the word Output there are two buttons: the down arrow indicates the possibility to split the output container from east to south and vice versa to have two possible views and the cog wheel indicates the possibility to modify the editor’s options.          
 It will open a model panel and you can choose to increase or decrease the width of the letter both on editor and output.      
-Ace has different themes and you can choose one of this from bright to dark. All editors on the tab will be changed.  
+Ace has different themes and you can choose one of this from bright to dark. All editors on the tab will be changed.
+
+![](https://github.com/DeMaCS-UNICAL/LoIDE/blob/master/docs/screenshots/screenshot2.png)  
 
 ***
    
@@ -38,3 +39,5 @@ Depending on the selected option, it will or will not show the text field to wri
 There are also the options for the executions of the program, in particular, by default, there is the option that will execute the program almost automatically, whenever you will insert a dot to complete a _rule_ or a _fact_.     
 
 Underneath there is the option to choose which programs inside the tab to execute contemporarily.
+
+![](https://github.com/DeMaCS-UNICAL/LoIDE/blob/master/docs/screenshots/screenshot3.png)
