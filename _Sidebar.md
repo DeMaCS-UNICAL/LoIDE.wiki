@@ -1,4 +1,3 @@
-1. [Quick Start Guide](https://github.com/DeMaCS-UNICAL/LoIDE/wiki/Quick-Start-Guide)
 1. [Shortcuts](https://github.com/DeMaCS-UNICAL/LoIDE/wiki/Shortcuts)
 1. [Features](https://github.com/DeMaCS-UNICAL/LoIDE/wiki/Features)
 1. [Web IDE description](https://github.com/DeMaCS-UNICAL/LoIDE/wiki/Web-IDE-description)
