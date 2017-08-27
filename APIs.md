@@ -4,9 +4,9 @@ The _Gui_ opens a communication canal with the web server _Node_ with the setted
 
 Meanwhile, the _Gui_, listens to receive the data or eventual errors from the web server.     
 
-The web server, just received the data, opens a communication canal with the web socket  _ASPServerExecutor_.
+The web server, just received the data, opens a communication canal with the web socket  _EmbASPServerExecutor_.
 
-_ASPServerExecutor_ receives the data, processes them with _DLV_ or _CLingo_ solver, based on the request, and sends them to the web server who is waiting for a response.      
+_EmbASPServerExecutor_ receives the data, processes them with _DLV_ or _CLingo_ solver, based on the request, and sends them to the web server who is waiting for a response.      
 The data, goes up again until the _Gui_ that will show them on the right container.     
 
 The datas are in **_Json_** format.    
