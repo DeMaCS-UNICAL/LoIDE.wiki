@@ -1,17 +1,60 @@
 ## Description of APIs
 ## Websocket
-The _Gui_ opens a communication canal with the web server _Node_ with the setted configurations (_solver options_, _program_).
-
-Meanwhile, the _Gui_, listens to receive the data or eventual errors from the web server.     
-
-The web server, just received the data, opens a communication canal with the web socket  _EmbASPServerExecutor_.
-
-_EmbASPServerExecutor_ receives the data, processes them with _DLV_ or _CLingo_ solver, based on the request, and sends them to the web server who is waiting for a response.      
-The data, goes up again until the _Gui_ that will show them on the right container.     
-
-The datas are in **_Json_** format.    
-
-### Success Request     
+Execute the **program** in "_program_" with the **option** in "_name_" and the specific **solver** in "_language_" and "_engine_"
+   
+### Example value 
+```javascript
+{
+  "language": "asp",
+  "engine": "dlv",
+  "option": [
+    {
+      "name": "-silent"
+    }
+  ],
+  "program": [
+    "test(1)."
+  ]
+}
+```
+### Json Schema
+```javascript
+{
+  "definitions": "API's schema",
+  "type": "object",
+  "properties": {
+    "engine": {
+      "default": "dlv",
+      "description": "The engine to run the program",
+      "type": "string"
+    },
+    "language": {
+      "default": "asp",
+      "description": "The language to run the program",
+      "type": "string"
+    },
+    "option": {
+          "name": {
+            "default": "",
+            "description": "The options of the solver",
+            "type": "string"
+          }
+      "type": "array"
+    },
+    "program": {
+        "default": "",
+        "description": "The program to be executed",
+        "type": "string"
+      "type": "array"
+    }
+  },
+ "required": ["engine", "language", "program"]
+}
+```
+### Parameter content type
+_application/json_     
+### Examples
+### Valid Request     
 * **Content**: 
 ```javascript
 {
@@ -37,7 +80,7 @@ The datas are in **_Json_** format.
 }     
 ```
 
-### Error Request     
+### Invalid Request     
 _**Please note the missing dot in the logic program**_     
 * **Content**: 
 ```javascript 
@@ -60,6 +103,6 @@ _**Please note the missing dot in the logic program**_
 ```javascript
 {
   "model": "",
-  "error": "Sorry, there is an error"
+  "error": "syntax error"
 }
 ```
