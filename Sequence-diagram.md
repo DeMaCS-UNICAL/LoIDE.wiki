@@ -1,1 +1,1 @@
-Description
+![Sequence Diagram](https://github.com/DeMaCS-UNICAL/LoIDE/blob/1b0e765384985bcea78ae9e90a1257d5a5b9d0e5/docs/documentation/sq.png?raw=true)
