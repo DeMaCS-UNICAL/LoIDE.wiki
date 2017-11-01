@@ -3,3 +3,4 @@
 1. [Web IDE description](https://github.com/DeMaCS-UNICAL/LoIDE/wiki/Web-IDE-description)
 1. [Technical Features](https://github.com/DeMaCS-UNICAL/LoIDE/wiki/Technical-Features)
 1. [APIs](https://github.com/DeMaCS-UNICAL/LoIDE/wiki/APIs)
+1. [Sequence Diagram](https://github.com/DeMaCS-UNICAL/LoIDE/wiki/Sequence-diagram)
