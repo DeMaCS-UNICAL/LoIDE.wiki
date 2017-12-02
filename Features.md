@@ -10,7 +10,7 @@ The user can customize layout and appearance of the “_Input_” and the “_Ou
 
 * _**Output highlighting**_     
 
-When the user selects an element of the output (for instance, a predicate name), all the elements with the same “name” will be auto- matically highlighted. The user can dynamically play with such highlighting and, as a consequence, the analysis of the results might be dramatically simplified.
+When the user selects an element of the output (for instance, a predicate name), all the elements with the same “name” will be automatically highlighted. The user can dynamically play with such highlighting and, as a consequence, the analysis of the results might be dramatically simplified.
 
 * _**Keyboard shortcuts**_     
 
