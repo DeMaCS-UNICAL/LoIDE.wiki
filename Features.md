@@ -10,7 +10,7 @@ At the end of the completed upload, the section will be closed automatically.
 
 You can download a configuration file _.json_ and inside we find, by default in json format, the solver options, program and output.    
 Example:     
-```
+```javascript
 {
   "language": "asp",
   "engine": "dlv",
