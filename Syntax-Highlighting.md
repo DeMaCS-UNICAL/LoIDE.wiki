@@ -1,0 +1,1 @@
+LoIDE currently support syntax highlighting only for _**ASP**_ language.
