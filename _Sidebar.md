@@ -6,7 +6,7 @@
 **UI**
 * [[Layout Overview]]
 * [[Keyboard Shortcuts]]
-* [[syntax highlighting]]
+* [[Syntax Highlighting]]
 
 **Theme**
 * [[Light Theme and Dark Theme]]
