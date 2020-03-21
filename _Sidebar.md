@@ -3,17 +3,14 @@
 **Guide**
 * [[Getting Started]]
 
-**UI**
+**UI & Features**
 * [[Layout Overview]]
+* [[Main Features]]
+* [[Languages Supported]]
 * [[Keyboard Shortcuts]]
-* [[Syntax Highlighting]]
 
 **Theme**
 * [[Light Theme and Dark Theme]]
-
-**Features**
-* [[Main Features]]
-* [[Languages Supported]]
 
 **For developer**
 * [[Execution Flow]]
