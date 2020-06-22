@@ -1,4 +1,4 @@
-## Description of APIs
+## Description of LoIDE API
 ## Websocket
 Execute the **program** in "_program_" with the **option** in "_name_" and the specific **solver** in "_language_" and "_engine_"
    
