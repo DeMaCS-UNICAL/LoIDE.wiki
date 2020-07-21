@@ -17,7 +17,7 @@ Execute the **program** in "_program_" with the **option** in "_name_" and the s
   ]
 }
 ```
-### Json Schema
+### JSON Schema
 ```javascript
 {
   "definitions": "API's schema",
