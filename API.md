@@ -3,7 +3,7 @@
 Execute the **program** in "_program_" with the **option** in "_name_" and the specific **solver** in "_language_" and "_engine_"
    
 ### Example value 
-```javascript
+```json
 {
   "language": "asp",
   "engine": "dlv",
@@ -18,7 +18,7 @@ Execute the **program** in "_program_" with the **option** in "_name_" and the s
 }
 ```
 ### JSON Schema
-```javascript
+```json
 {
   "definitions": "API's schema",
   "type": "object",
@@ -38,14 +38,13 @@ Execute the **program** in "_program_" with the **option** in "_name_" and the s
             "default": "",
             "description": "The options of the solver",
             "type": "string"
-          }
+          },
       "type": "array"
     },
     "program": {
         "default": "",
         "description": "The program to be executed",
         "type": "string"
-      "type": "array"
     }
   },
  "required": ["engine", "language", "program"]
@@ -56,7 +55,7 @@ _application/json_
 ### Examples
 ### Valid Request     
 * **Content**: 
-```javascript
+```json
 {
   "language": "asp",
   "engine": "dlv",
@@ -73,7 +72,7 @@ _application/json_
 
 ### Success Response     
 * **Content:** 
-```javascript
+```json
 {
   "model": "{test(1)}\n",
   "error": ""
@@ -83,7 +82,7 @@ _application/json_
 ### Invalid Request     
 _**Please note the missing dot in the logic program**_     
 * **Content**: 
-```javascript 
+```json
 {
   "language": "asp",
   "engine": "dlv",
@@ -100,7 +99,7 @@ _**Please note the missing dot in the logic program**_
      
 ### Error Response
 * **Content**: 
-```javascript
+```json
 {
   "model": "",
   "error": "syntax error"
