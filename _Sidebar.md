@@ -12,6 +12,6 @@
 **Theme**
 * [[Light Theme and Dark Theme]]
 
-**For developer**
+**For developers**
 * [[Execution Flow]]
 * [[API]]
