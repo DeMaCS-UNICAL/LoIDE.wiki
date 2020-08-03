@@ -4,7 +4,7 @@
 
 In the right section, you can drag and drop the file to open, or you can manually select it by the button choose file.
 
-It's possible to open multiple files, but you can open one configuration file (_.json_) at a time. If you open a second configuration file all the previous configurations will be deleted and set with the new one. When you open multiple files in LoIDE it opens each file in different tabs with its content.
+It's possible to open multiple files, but you can open one configuration file (_.json_) at a time. If you open a second configuration file, all the previous configurations will be deleted and set with the new one. When you open multiple files in LoIDE it opens each file in different tabs with its content.
 It accepts any type of file format, in particular, if the file is _.json_ it will set the configuration, otherwise, it will show on the text editor.
 At the end of the completed upload, the section will be closed automatically.
 
@@ -24,7 +24,7 @@ Example:
       ]
     }
   ],
-  "runAuto": "true",
+  "runAuto": "on",
   "tab": [
     "editor1"
   ],
@@ -35,7 +35,7 @@ Example:
 
 ### _Share project_
 
-It’s possible to share the project via URL from share popover clinking on the Share button. LoIDE will generate an URL that will contain all the programs of each tab with its names the language and the solver used. The link can be copied simply by clicking the copy button on the right. Once the user opens the link, it will open the LoIDE web page with the text loaded on the first tab. To avoid having a long URL to be shared we used the [is.gd](https://is.gd) URL shortening service.
+It’s possible to share the project via URL from share popover clinking on the Share button. LoIDE will generate an URL that will contain all the programs of each tab with its names, the language and the solver used. The link can be copied simply by clicking the copy button on the right. Once the user opens the link, it will open the LoIDE web page with the project loaded on. To avoid having a long URL to be shared we used the [is.gd](https://is.gd) URL shortening service.
 
 ### _Run Options Panel_
 
