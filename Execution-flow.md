@@ -1,4 +1,7 @@
 ![Sequence Diagram](https://github.com/DeMaCS-UNICAL/LoIDE/blob/master/docs/documentation/sq.png?raw=true)
+
+_This flow refers to the moment when the user runs the project or the tab._
+
 The GUI opens a communication canal with the Web Server Node to send the data (solver options, program).
 
 The Web Server just received the data, opens a communication canal with the Web Socket EmbASPServerExecutor.
