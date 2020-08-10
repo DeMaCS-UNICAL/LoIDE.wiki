@@ -9,6 +9,4 @@
 ## What is LoIDE?
 **LoIDE** is a Web-based IDE for Logic Programming. The aim is to offer a development environment available from any device including many useful features for development.
 
-_**It is still at the early stages of development. We do NOT recommend it for production yet.**_
-
 
