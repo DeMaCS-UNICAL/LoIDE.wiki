@@ -8,4 +8,4 @@ The Web Server just received the data, opens a communication canal with the Web 
 
 EmbASPServerExecutor checks before processing them, and if they are invalid sends an error message, otherwise, it processes them with the chosen solver, and sends them to the Web Server who is waiting for a response.     
 
-The data goes up again until the Gui, and they will be shown in the right container.
+The data goes up again until the GUI, and they will be shown in the right container.
