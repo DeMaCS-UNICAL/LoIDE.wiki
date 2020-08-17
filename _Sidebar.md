@@ -2,7 +2,7 @@
 
 **Guide**
 * [[Getting Started]]
-* [[How set up HTTP S ports and SSL TSL on the server]]
+* [[HTTP ports and TSL support]]
 
 **UI & Features**
 * [[Layout Overview]]
