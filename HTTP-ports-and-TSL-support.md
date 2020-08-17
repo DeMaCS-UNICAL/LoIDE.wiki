@@ -2,10 +2,7 @@ LoIDE can be configured to use HTTP or HTTPS (o both).
 It's possible to set HTTP and HTTPS ports and the path of the SSL/TSL certificate files in the `app-config.json`.
 The file is located in the `config` folder.
 
-The schema of the JSON file is:
-```
-ADD SCHEMA
-```
+The schema of the JSON file can be found [here](https://github.com/DeMaCS-UNICAL/LoIDE/blob/master/config/app-config-schema.json).
 
 The default values of the JSON file are:
 ```
