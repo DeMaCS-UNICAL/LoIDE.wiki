@@ -9,9 +9,7 @@
 * [[Main Features]]
 * [[Languages Supported]]
 * [[Keyboard Shortcuts]]
-
-**Theme**
-* [[Light Theme and Dark Theme]]
+* [[Light-Dark Mode]]
 
 **For developers**
 * [[Execution Flow]]
