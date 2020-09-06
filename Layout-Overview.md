@@ -20,6 +20,7 @@ For example, for those using macOS will display the button _command_ rather than
 _**At the center**_ of the screen there is a navigation bar for the tabs, which for each tab contains the text editor to insert the program to execute. The syntax will be highlighted according to the standard _ASP-Core-2_.  
 
 In the navigation bar there is a toolbar that contains some buttons with features that refer to the current tab:  
+* Delete all the tabs button
 * Save content button
 * Cut button
 * Copy button
@@ -32,6 +33,7 @@ On every tab near of its name there is a little button that opens a dropdown wit
 * Run
 * Rename
 * Duplicate
+* Clear content
 * Save content
 * Delete
   
@@ -43,7 +45,10 @@ The window will be resized according to the dimension of your browser.
     
 _**At the right**_, there is the section of the output, where they will display the _Answer Sets_ of the program.     
 Next to this section, there is a bar, and thanks to this you can resize or hide, temporarily, the section of the output.     
-Next to the word Output there are two buttons: the down arrow indicates the possibility to split the output container from east to south and vice versa to have two possible views and the download content button to download the output.
+Next to the word Output, there are three buttons:
+* the download content button to download the output
+* the clear output button that clears the output
+* the down arrow button indicates the possibility to split the output container from east to south and vice versa to have two possible views
 
 ![](https://github.com/DeMaCS-UNICAL/LoIDE/blob/master/docs/screenshots/screenshot2.png)  
 
@@ -59,6 +64,6 @@ There are also the options for the executions of the program, in particular, by 
 
 Underneath there is the section to choose which programs inside the tab to execute contemporarily or to execute the current tab.
 
-At the last there is a reset button to reset all the panel with default values
+At the last, there is a reset button to reset all the panel with default values
 
 ![](https://github.com/DeMaCS-UNICAL/LoIDE/blob/master/docs/screenshots/screenshot3.png)
