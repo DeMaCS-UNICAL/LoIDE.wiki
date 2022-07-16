@@ -1,6 +1,6 @@
 ## Description of the configuration files
 
-There are two configuration files:
+There are two JSON configuration files:
 
-* [[Getting Started]]
-* Configuration of supported services
+* [[Start configuration file]]
+* [[Supported services configuration file]]
