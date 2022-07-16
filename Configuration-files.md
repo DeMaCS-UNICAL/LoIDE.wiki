@@ -2,5 +2,5 @@
 
 There are two configuration files:
 
-* App configurations
+* [[Getting Started]]
 * Configuration of supported services
