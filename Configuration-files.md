@@ -9,6 +9,9 @@ There are two JSON configuration files:
 * [[Start configuration file]]
 * [[Supported services configuration file]]
 
+Consideration about notation:
+* In the documentation properties that are preceded by the symbol `+` are mandatory, while those preceded by the symbol `-` are optional.
+
 ### Markdown documentation generation
 
 The json-schema-form-humans library was used to generate the Markdown documentation featured in this wiki. Follow the instructions on installation and execution in the project repository. 
