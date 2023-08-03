@@ -14,3 +14,6 @@
 **For developers**
 * [[Execution Flow]]
 * [[API]]
+* [[Configuration files]]
+  * [[Start configuration file]]
+  * [[Supported services configuration file]]
